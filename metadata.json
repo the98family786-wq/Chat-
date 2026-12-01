@@ -1,0 +1,6 @@
+{
+  "name": "THE98 CHAT",
+  "description": "Real-time Android messaging, WebRTC audio/video calling, status updates, and communities powered by Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

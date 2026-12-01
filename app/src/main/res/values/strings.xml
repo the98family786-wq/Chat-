@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">THE98 CHAT</string>
+    <string name="channel_messages_name">Messages</string>
+    <string name="channel_messages_desc">Private and group message notifications</string>
+    <string name="channel_calls_name">Audio &amp; Video Calls</string>
+    <string name="channel_calls_desc">Incoming and missed WebRTC call alerts</string>
+    <string name="channel_social_name">Status &amp; Invites</string>
+    <string name="channel_social_desc">Friend requests, group invites, and status replies</string>
+    <string name="channel_general_name">General Alerts</string>
+    <string name="channel_general_desc">Account and system notifications</string>
+</resources>

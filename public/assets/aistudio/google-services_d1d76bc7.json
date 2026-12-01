@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "15676173256",
+    "project_id": "whatsapp-eacaf",
+    "storage_bucket": "whatsapp-eacaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15676173256:android:733aa52660e9a2bbe32efd",
+        "android_client_info": {
+          "package_name": "com.example.myempty.whatsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFLLXsSiQw2ynRXheUZVC9RBGNX_O7BOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
